@@ -1,5 +1,6 @@
 public class Student {
 
+    private int ID;
     private String name;
     private int age;
     private String group;
@@ -15,7 +16,7 @@ public class Student {
     }
 
     public String getStudent(){
-        return name + " " + age + " " + group + " " + gpa;
+        return ID + " " + name + " " + age + " " + group + " " + gpa;
     }
 
     public String getName() {
@@ -38,6 +39,14 @@ public class Student {
     public void setGroup(String group) {
         this.group = group;
 
+    }
+
+    public void setID(int ID) {
+        this.ID = ID;
+    }
+
+    public int getID() {
+        return ID;
     }
 
     public void setGrades(int[] grades){
