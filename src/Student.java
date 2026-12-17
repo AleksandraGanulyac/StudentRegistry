@@ -1,5 +1,3 @@
-import java.util.ArrayList;
-
 public class Student {
 
     private String name;
@@ -8,11 +6,11 @@ public class Student {
     private double gpa;
     private int[] grades;
 
-    Student(String name, int age, String group, int grades[]){
+    Student(String name, int age, String group, int[] grades){
         this.name = name;
         this.age = age;
         this.group = group;
-        this.grades = grades;
+        setGrades(grades);
         gpa = countGpa();
     }
 
@@ -39,8 +37,13 @@ public class Student {
     //Студент может сменить группу
     public void setGroup(String group) {
         this.group = group;
+
     }
 
+    public void setGrades(int[] grades){
+        this.grades = grades;
+        gpa = countGpa();
+    }
     //Расчет среднего балла
     private double countGpa(){
         double sum = 0;
