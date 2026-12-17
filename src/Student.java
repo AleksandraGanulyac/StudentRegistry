@@ -15,4 +15,32 @@ public class Student {
     public String getStudent(){
         return name + " " + age + " " + group + " " + gpa;
     }
+
+    public String getName() {
+        return name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public String getGroup() {
+        return group;
+    }
+
+    public double getGpa() {
+        return gpa;
+    }
+
+    //Студент может сменить группу
+    public void setGroup(String group) {
+        this.group = group;
+    }
+
+    //У студента может поменяться средний балл
+    public void setGpa(double gpa) {
+        if(gpa > 0){
+            this.gpa = gpa;
+        }
+    }
 }
