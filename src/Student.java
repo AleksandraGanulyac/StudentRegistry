@@ -11,4 +11,8 @@ public class Student {
         this.group = group;
         this.gpa = gpa;
     }
+
+    public String getStudent(){
+        return name + " " + age + " " + group + " " + gpa;
+    }
 }
